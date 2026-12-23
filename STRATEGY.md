@@ -13,3 +13,5 @@ at most 8 words / 100 chars, total ≤ 180 chars.
   total ≤ 180, note ≤ 8 words and ≤ 100 chars) and throws before writing
   `entry.txt` if any rule breaks, so the submitted text can never drift
   out of spec.
+
+Validated locally before submission.
